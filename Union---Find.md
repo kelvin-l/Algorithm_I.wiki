@@ -41,6 +41,7 @@ public void union(int p, int q) {                     2N+1 -> N
     int j = root[q]; 
     id[i] = j
     }
+```
 ## weighting
  linking root of smaller tree to root of larger tree
 ```java
