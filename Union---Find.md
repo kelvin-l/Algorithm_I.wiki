@@ -1,3 +1,5 @@
+[Lecture Slides](https://d18ky98rnyall9.cloudfront.net/_b65e7611894ba175de27bd14793f894a_15UnionFind.pdf?Expires=1534636800&Signature=FmY6lpGXXRqO28jpr96zyuZxRTbFjsxIn6x9w6TpKpIMcTDodBB3d3fix1MQBWhOzF0aJ6chsdpi4StwyW7BTopKgyj83DAbT7DYxnYUbpA4zewMoDWrP5bzE7x2jQ2XH2q5n9KAidXg~rZjZcrnBsA42MWqsFWIDMJJT~pJG0I_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A)
+
 ## Dynamic connectivity
 Two functions: connection, union
 Connected components: { 0 } { 1 4 5 } { 2 3 6 7 }
