@@ -2,6 +2,7 @@
 
 ### stack: LIFO / queue: FIFO
 ```java
+## linked list implementation
 public class LinkedStackOfStrings {
     private Node first = null;
     # an inner class
@@ -21,6 +22,28 @@ public class LinkedStackOfStrings {
     public String pop() {
         String item = first.item;
         first = first.next;
+        return item;
+    }
+}
+```
+```java
+## array implementation
+public class FixedCapacityStackOfStrings {
+    private String[] s;
+    private int N = 0;
+
+    public FixedCapacityStackOfStrings(int capacity) {
+        s = new String[capacity];
+    }
+    public boolean isEmpty() {
+        return N == 0;
+    }
+    public void push(String item) {
+        s[N++] = item;
+    }
+    public String pop() {
+        String item = s[--N];
+        s[N] = null;    ### avoid loitering
         return item;
     }
 }
