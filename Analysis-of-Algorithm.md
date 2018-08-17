@@ -1,3 +1,5 @@
+[Lecture Slides](https://d18ky98rnyall9.cloudfront.net/_9e4b178fa46f2b27f7beefbc5b1d2727_14AnalysisOfAlgorithms.pdf?Expires=1534636800&Signature=dvU4WrgnJJQSuR49mk4WU-nAOMxhVgKE2ls1LeYT4nAclGEypsh~W~VRJIf6LySeadkavMddIErCZny28QQmPFGdZtQ91SniEoKHrFKs0S3tR3D60Eo24UBfaddMNlzEDPNifQ57jSNO7tnuhwjh2Wn-X8yuFbk6DTepnXmJiEo_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A)
+
 ## Observations, then make predictions
 ### 3-Sum problem
 ```java
