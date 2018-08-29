@@ -74,7 +74,6 @@ public String pop() {
 }
 ```
 Array is between 25% and 100% full.
-***
-
-array stack: individual operation fast, but unstable, every operation takes constant amortized time.
-linked list stack: assure every operation works, extra time and space to deal with the links.
+* array stack: individual operation fast, but unstable, every operation takes constant amortized time.
+* linked list stack: assure every operation works, extra time and space to deal with the links.
+### queue: FIFO
