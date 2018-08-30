@@ -77,3 +77,76 @@ Array is between 25% and 100% full.
 * array stack: individual operation fast, but unstable, every operation takes constant amortized time.
 * linked list stack: assure every operation works, extra time and space to deal with the links.
 ### queue: FIFO
+```java
+## Linked List implementation
+public class LinkedQueueOfStrings {
+    private Node first, last;
+
+    private class Node {
+	String item;
+	Node next;
+    }
+    public boolean isEmpty() {
+	return first == null;
+    }
+    public void enqueue(String item) {
+	Node oldlast = last;
+	last = new Node();
+	last.item = item;
+	last.next = null;
+	if (isEmpty()) first = last;
+	else oldlast.next = last;
+    }
+    public String dequeue() {
+	String item = first.item;
+	first = first.next;
+	if (isEmpty()) last = null;
+	return item;
+    }
+}
+```
+```java
+## array implementation
+public class FixedCapacityQueueOfStrings {
+	private String[] s;
+	private int head;
+	private int tail;
+
+	public FixedCapacityQueueOfStrings(int capacity) {
+		s = new String[capacity]
+		head = -1;
+		tail = -1;
+	}
+	public boolean isEmpty() {
+		return (head == -1 && tail == -1);
+	}
+	public void enqueue(String item) {
+		if ((tail+1)%capacity == head) {
+			throw new IllegalStateException("Queue is full");
+		}
+		else if (isEmpty()) {
+			head++;
+			tail++;
+			s[tail] = item;
+		}
+		else {
+			tail = (tail+1)%capacity;
+			s[tail] = item;
+		}
+	}
+	public String dequeue() {
+		String item = null;
+		if (isEmpty()) throw new IllegalStateException("Queue is empty");
+		else if (head == tail) {
+			item = s[head];
+			head = -1;
+			tail = -1;
+		}
+		else {
+			item = s[head];
+			head = (head+1)%capacity;
+		}
+		return item;
+	}
+}
+```
