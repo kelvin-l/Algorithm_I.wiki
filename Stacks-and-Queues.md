@@ -150,3 +150,65 @@ public class FixedCapacityQueueOfStrings {
 	}
 }
 ```
+
+### Generics
+when defining public class, instead of `LinkedStackOfStrings`, use `Stack<Item>`, and replace all `String` with `Item`, `Item` could be Integer, String, etc.
+
+### Iterators
+```java
+## interface
+public interface Iterable<Item> {
+    Iterator<Item> iterator();
+}
+public interface Iterator<Item> {
+    boolean hasNext();
+    Item next();
+}
+```
+```java
+## client implementation
+for (String s: stack) StdOut.println(s)
+## when implement Iterable when define class, above is equivalent to
+Iterator<String> i = stack.iterator();
+while (i.hasNext()) {
+    String s = i.next();
+    StdOut.println(s);
+}
+```
+```java
+## how to define
+import java.util.Iterator;
+### linked list
+public class Stack<Item> implements Iterable<Item> {
+    ...
+
+    public Iterator<Item> iterator() {
+        return new ListIterator();
+    }
+    private class ListIterator implements Iterator<Item> {
+        private Node current = first;
+
+        public boolean hasNext() { return current != null; }
+        public Item next() {
+            Item item = current.item;
+            current = current.next;
+            return item;
+        }
+    }
+}
+
+### array
+public class Stack<Item> implements Iterable<Item> {
+    ...
+
+    public Iterator<Item> iterator() {
+        return new ReverseArrayIterator();
+    }
+    private class ReverseArrayIterator implements Iterator<Item> {
+        private int i = N;
+
+        public boolean hasNext() { return i > 0; }
+        public Item next() { return s[--i]; }
+    }
+}
+```
