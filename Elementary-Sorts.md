@@ -1,0 +1,2 @@
+[Lecture Slides]
+(https://d18ky98rnyall9.cloudfront.net/_f03960834ff947e41e6b16e8431ab227_21ElementarySorts.pdf?Expires=1539129600&Signature=QmYbMOLrzH1CsqZ2CCBwq~I-lbkdpYxjUm2od5dQQ~4JHzlmqdgBTk1xskFwBvWPsmdNoOk07ZgASXTs-mJn3bS9nTAQXchlHEyTZUdUwX-Y8-lnAppkjjun~l87zOjuI64zQUwKXM~pH9Ay2HLQCDQskibr7~JmtuAAmIoMerQ_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A)
